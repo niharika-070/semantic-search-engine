@@ -1,0 +1,24 @@
+START HERE — Semantic Search Engine
+
+1) Install Python 3.10–3.12. During installation, select “Add Python to PATH”.
+2) Extract this ZIP to a simple folder, e.g. Desktop\semantic-search-engine.
+3) Open that folder in VS Code (File > Open Folder).
+4) Open Terminal > New Terminal.
+5) Run each command separately:
+   python -m venv .venv
+   .venv\Scripts\activate
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+6) Start the app:
+   python -m streamlit run app.py
+7) In the browser, upload one or more text-based PDFs in the sidebar. Click “Build Search Index”.
+8) Enter a natural-language question and click Search. Try both Semantic and TF-IDF methods.
+9) To evaluate: open a second VS Code terminal, activate the environment, then run:
+   .venv\Scripts\activate
+   python evaluation.py
+
+If activation is blocked in PowerShell, run this once in that terminal:
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+Then activate again.
+
+First model download needs internet and may take a few minutes.

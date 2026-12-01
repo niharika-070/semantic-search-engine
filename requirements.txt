@@ -1,0 +1,6 @@
+streamlit
+sentence-transformers
+faiss-cpu
+PyMuPDF
+numpy<2
+scikit-learn
